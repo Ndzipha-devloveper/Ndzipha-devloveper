@@ -77,6 +77,8 @@
     <path d="M893 243c9 20 24 31 43 31s35-11 45-31l17 11-27 53h-69l-27-53z" fill="#24183F" stroke="#8B5CF6" stroke-width="2"/>
     <path d="M924 272l12 15 13-15-5 38h-15z" fill="#67E8F9" fill-opacity=".7"/>
     <path d="M848 303l24-12M1008 303l-23-12" stroke="#C4B5FD" stroke-opacity=".45" stroke-width="3"/>
+    <g>
+      <animateTransform attributeName="transform" type="rotate" values="-1.5 930 180;1.5 930 180;-1.5 930 180" dur="8s" repeatCount="indefinite"/>
     <!-- face -->
     <path d="M864 144c0-40 26-67 70-67 44 0 69 29 69 68v30c0 41-29 73-69 73-41 0-70-32-70-73z" fill="#F2C6B8" stroke="#FBCFE8" stroke-width="2"/>
     <path d="M860 151c-13-59 13-96 67-103 52-7 89 21 91 70-13-5-25-14-34-27-19 20-50 31-96 29-3 15-12 26-28 31z" fill="url(#hair)" stroke="#DDD6FE" stroke-width="2"/>
@@ -88,18 +90,28 @@
     <rect x="996" y="146" width="14" height="34" rx="7" fill="#17122A" stroke="#67E8F9" stroke-width="2"/>
     <!-- expressive eyes -->
     <path d="M879 164q16-14 32 0M942 164q16-14 32 0" fill="none" stroke="#563B6E" stroke-width="4"/>
-    <ellipse cx="895" cy="178" rx="8" ry="13" fill="#27203C"/>
-    <ellipse cx="958" cy="178" rx="8" ry="13" fill="#27203C"/>
+    <ellipse cx="895" cy="178" rx="8" ry="13" fill="#27203C">
+      <animate attributeName="cx" values="895;891;899;895" keyTimes="0;.2;.65;1" dur="7.5s" repeatCount="indefinite"/>
+      <animate attributeName="ry" values="13;13;1;13" keyTimes="0;.92;.945;1" dur="5.8s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse cx="958" cy="178" rx="8" ry="13" fill="#27203C">
+      <animate attributeName="cx" values="958;954;962;958" keyTimes="0;.2;.65;1" dur="7.5s" repeatCount="indefinite"/>
+      <animate attributeName="ry" values="13;13;1;13" keyTimes="0;.92;.945;1" dur="5.8s" repeatCount="indefinite"/>
+    </ellipse>
     <ellipse cx="898" cy="175" rx="2.8" ry="4.3" fill="#67E8F9">
+      <animate attributeName="cx" values="898;894;902;898" keyTimes="0;.2;.65;1" dur="7.5s" repeatCount="indefinite"/>
       <animate attributeName="opacity" values="1;1;0;1" keyTimes="0;.93;.96;1" dur="5s" repeatCount="indefinite"/>
     </ellipse>
     <ellipse cx="961" cy="175" rx="2.8" ry="4.3" fill="#67E8F9">
+      <animate attributeName="cx" values="961;957;965;961" keyTimes="0;.2;.65;1" dur="7.5s" repeatCount="indefinite"/>
       <animate attributeName="opacity" values="1;1;0;1" keyTimes="0;.93;.96;1" dur="5s" repeatCount="indefinite"/>
     </ellipse>
+    <path d="M879 178q16 8 32 0M942 178q16 8 32 0" fill="none" stroke="#563B6E" stroke-width="3" opacity="0">
+      <animate attributeName="opacity" values="0;0;1;0" keyTimes="0;.92;.945;1" dur="5.8s" repeatCount="indefinite"/>
+    </path>
     <path d="M926 181l-4 14 8 1M914 207q12 9 25 0" fill="none" stroke="#B7657D" stroke-width="2.5"/>
     <path d="M876 194q12 7 22 0M953 194q12 7 22 0" fill="none" stroke="#F093A8" stroke-opacity=".65" stroke-width="5"/>
-    <!-- hands typing -->
-    <path d="M859 306l-29 23 22 21 37-31M990 305l29 23-22 21-38-31" fill="#E9B7AD" stroke="#FBCFE8" stroke-width="2"/>
+    </g>
     <!-- laptop -->
     <path d="M862 303h196l18 77H844z" fill="url(#screen)" stroke="#67E8F9" stroke-width="2"/>
     <path d="M878 315h164v48H878z" fill="#100B1D" stroke="#8B5CF6" stroke-opacity=".7"/>
@@ -107,6 +119,17 @@
     <circle cx="898" cy="325" r="2" fill="#FBBF24"/>
     <circle cx="906" cy="325" r="2" fill="#34D399"/>
     <path d="M892 340l7 6-7 6M905 352h23" fill="none" stroke="#67E8F9" stroke-width="2"/>
+    <!-- hands typing on the keyboard -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;1 0;0 -2;0 0" dur=".72s" repeatCount="indefinite"/>
+      <path d="M858 316l-17 24 20 23 29 5 5-10-24-8-12-13 15-16z" fill="#E9B7AD" stroke="#FBCFE8" stroke-width="2"/>
+      <path d="M883 357l-2 9M891 358l-1 9M899 360v8" fill="none" stroke="#B7657D" stroke-width="1.5"/>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -2;-1 0;0 -3;0 0" dur=".72s" begin=".36s" repeatCount="indefinite"/>
+      <path d="M1062 316l17 24-20 23-29 5-5-10 24-8 12-13-15-16z" fill="#E9B7AD" stroke="#FBCFE8" stroke-width="2"/>
+      <path d="M1037 357l2 9M1029 358l1 9M1021 360v8" fill="none" stroke="#B7657D" stroke-width="1.5"/>
+    </g>
     <path d="M837 381h246l-16 9H850z" fill="#24183F" stroke="#A78BFA" stroke-width="2"/>
     <path d="M945 383h31" stroke="#67E8F9" stroke-width="2"/>
   </g>
