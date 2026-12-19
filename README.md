@@ -3,8 +3,12 @@
 <img src="assets/animations/banner.svg" alt="Siyamthanda Ndzipha - Final Year Software Engineering Student at WeThinkCode_" width="100%">
 
 <a href="https://github.com/Ndzipha-devloveper">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=D9B5FF&background=080611&center=true&vCenter=true&width=700&height=60&lines=Final+Year+Software+Engineering+Student;Backend+Developer+in+the+making;AWS+Cloud+Computing+Learner;Building+one+commit+at+a+time" alt="Typing animation">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=67E8F9&background=08061100&center=true&vCenter=true&width=760&height=54&lines=Backend+development+%E2%80%A2+APIs+%E2%80%A2+databases;Learning+AWS+and+building+in+the+cloud;Curiosity+in.+Working+software+out." alt="Animated tagline: backend development, cloud learning, and building software">
 </a>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/siyamthanda-ndzipha-b8364a299/)
+[![Email](https://img.shields.io/badge/Email-Say_hello-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white)](mailto:endzipha@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-06B6D4?style=for-the-badge&logo=firefoxbrowser&logoColor=white)](http://siyamthanda-portfolio-site.s3-website.eu-north-1.amazonaws.com/)
 
 </div>
 
