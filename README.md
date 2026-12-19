@@ -16,6 +16,10 @@
 
 <h2 align="center">Hello, world</h2>
 
+<div align="center">
+  <img src="assets/animations/section-transition.svg" alt="Animated neon divider" width="97%">
+</div>
+
 <table width="100%">
 <tr>
 <td width="38%" align="center" valign="top">
@@ -51,6 +55,10 @@ Alongside my studies, I'm a peer tutor and tech mentor. Explaining a concept to 
 </div>
 
 <br>
+
+<div align="center">
+  <img src="assets/animations/about-circuit.svg" alt="Animated circuit illustrating backend development, mentoring and AWS cloud" width="97%">
+</div>
 
 ## <img src="https://img.shields.io/badge/About_Me-100B1D?style=for-the-badge&labelColor=100B1D&color=8B5CF6" alt="About Me">
 
@@ -95,9 +103,15 @@ Alongside my studies, I'm a peer tutor and tech mentor. Explaining a concept to 
 </tr>
 </table>
 
+<div align="center">
+  <img src="assets/animations/section-transition.svg" alt="Animated neon divider" width="97%">
+</div>
+
 ## <img src="https://img.shields.io/badge/Tech_Stack-100B1D?style=for-the-badge&labelColor=100B1D&color=8B5CF6" alt="Tech Stack">
 
 <div align="center">
+
+<img src="assets/animations/tech-conveyor.svg" alt="Animated technology stack" width="97%">
 
 <img src="https://skillicons.dev/icons?i=java,python,cs,mysql,html,css,js,aws,docker,linux,git,github,maven&theme=dark&perline=7" alt="Java, Python, C#, MySQL, HTML, CSS, JavaScript, AWS, Docker, Linux, Git, GitHub and Maven">
 
@@ -109,7 +123,15 @@ Alongside my studies, I'm a peer tutor and tech mentor. Explaining a concept to 
 
 **Concepts I work with:** `OOP` `API Development` `REST APIs` `Backend Development` `Database Design` `Software Testing` `Systems Design` `Legacy Code`
 
+<div align="center">
+  <img src="assets/animations/section-transition.svg" alt="Animated neon divider" width="97%">
+</div>
+
 ## <img src="https://img.shields.io/badge/Featured_Projects-100B1D?style=for-the-badge&labelColor=100B1D&color=8B5CF6" alt="Featured Projects">
+
+<div align="center">
+  <img src="assets/animations/projects-pipeline.svg" alt="Animated project delivery pipeline" width="97%">
+</div>
 
 <table width="100%">
 <tr>
@@ -199,6 +221,10 @@ Hands-on cloud learning and deployment work, including serverless contact workfl
 
 More detail on every project is available on my [portfolio website](http://siyamthanda-portfolio-site.s3-website.eu-north-1.amazonaws.com/).
 
+<div align="center">
+  <img src="assets/animations/section-transition.svg" alt="Animated neon divider" width="97%">
+</div>
+
 ## <img src="https://img.shields.io/badge/GitHub_Statistics-100B1D?style=for-the-badge&labelColor=100B1D&color=8B5CF6" alt="GitHub Statistics">
 
 <div align="center">
@@ -212,6 +238,10 @@ More detail on every project is available on my [portfolio website](http://siyam
 
 <img src="https://komarev.com/ghpvc/?username=Ndzipha-devloveper&style=flat-square&color=8B5CF6&label=Profile+Views" alt="Profile views">
 
+</div>
+
+<div align="center">
+  <img src="assets/animations/section-transition.svg" alt="Animated neon divider" width="97%">
 </div>
 
 ## <img src="https://img.shields.io/badge/Let's_Connect-100B1D?style=for-the-badge&labelColor=100B1D&color=8B5CF6" alt="Let's Connect">
@@ -244,7 +274,5 @@ More detail on every project is available on my [portfolio website](http://siyam
 <br>
 
 <div align="center">
-
-Thanks for visiting my profile!
-
+  <img src="assets/animations/footer-pulse.svg" alt="Animated footer: thanks for visiting" width="97%">
 </div>
