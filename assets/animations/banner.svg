@@ -1,115 +1,150 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title description">
-  <title id="title">Siyamthanda Ndzipha — Software Engineer in the making</title>
-  <desc id="description">An animated neon-purple and cyan banner for a final-year software engineering student focused on backend development and cloud computing.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title description">
+  <title id="title">Siyamthanda Ndzipha — software engineer in the making</title>
+  <desc id="description">A neon-lit anime-inspired coder works at a laptop beside Siyamthanda's name and software engineering focus.</desc>
   <defs>
     <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#080611"/>
+      <stop stop-color="#080611"/>
       <stop offset=".58" stop-color="#100B1D"/>
       <stop offset="1" stop-color="#1D1040"/>
     </linearGradient>
-    <radialGradient id="ambient" cx="78%" cy="45%" r="62%">
-      <stop offset="0" stop-color="#8B5CF6" stop-opacity=".42"/>
+    <radialGradient id="ambient" cx="82%" cy="48%" r="58%">
+      <stop stop-color="#8B5CF6" stop-opacity=".42"/>
       <stop offset=".58" stop-color="#4F46E5" stop-opacity=".12"/>
       <stop offset="1" stop-color="#080611" stop-opacity="0"/>
-      <animate attributeName="cx" values="78%;72%;78%" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="82%;76%;82%" dur="10s" repeatCount="indefinite"/>
     </radialGradient>
     <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#8B5CF6"/>
+      <stop stop-color="#8B5CF6"/>
       <stop offset=".5" stop-color="#67E8F9"/>
       <stop offset="1" stop-color="#C084FC"/>
       <animate attributeName="x1" values="0;1;0" dur="7s" repeatCount="indefinite"/>
       <animate attributeName="x2" values="1;0;1" dur="7s" repeatCount="indefinite"/>
     </linearGradient>
-    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#67E8F9" stop-opacity="0"/>
-      <stop offset=".5" stop-color="#C084FC" stop-opacity=".8"/>
-      <stop offset="1" stop-color="#67E8F9" stop-opacity="0"/>
+    <linearGradient id="hair" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#E9D5FF"/>
+      <stop offset=".42" stop-color="#A78BFA"/>
+      <stop offset="1" stop-color="#6D28D9"/>
+    </linearGradient>
+    <linearGradient id="hoodie" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#31205D"/>
+      <stop offset="1" stop-color="#17122A"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#17132B"/>
+      <stop offset="1" stop-color="#080611"/>
     </linearGradient>
     <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
-      <path d="M36 0H0V36" fill="none" stroke="#A78BFA" stroke-opacity=".09" stroke-width="1"/>
-      <circle cx="0" cy="0" r="1.2" fill="#67E8F9" fill-opacity=".26"/>
+      <path d="M36 0H0V36" fill="none" stroke="#A78BFA" stroke-opacity=".08"/>
+      <circle cx="0" cy="0" r="1.2" fill="#67E8F9" fill-opacity=".25"/>
     </pattern>
     <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
       <feGaussianBlur stdDeviation="5" result="blur"/>
       <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
     <filter id="soft-glow" x="-80%" y="-80%" width="260%" height="260%">
-      <feGaussianBlur stdDeviation="12"/>
+      <feGaussianBlur stdDeviation="14"/>
     </filter>
   </defs>
 
-  <rect width="1200" height="360" rx="22" fill="url(#background)"/>
-  <rect width="1200" height="360" rx="22" fill="url(#grid)"/>
-  <rect width="1200" height="360" rx="22" fill="url(#ambient)"/>
+  <rect width="1200" height="420" rx="24" fill="url(#background)"/>
+  <rect width="1200" height="420" rx="24" fill="url(#grid)"/>
+  <rect width="1200" height="420" rx="24" fill="url(#ambient)"/>
 
-  <circle cx="980" cy="174" r="106" fill="none" stroke="#8B5CF6" stroke-opacity=".2" stroke-width="1"/>
-  <circle cx="980" cy="174" r="78" fill="none" stroke="#67E8F9" stroke-opacity=".25" stroke-dasharray="2 9" stroke-width="2">
-    <animateTransform attributeName="transform" type="rotate" from="0 980 174" to="360 980 174" dur="32s" repeatCount="indefinite"/>
-  </circle>
-  <g filter="url(#glow)">
-    <circle cx="980" cy="96" r="3.5" fill="#67E8F9">
-      <animateTransform attributeName="transform" type="rotate" from="0 980 174" to="360 980 174" dur="12s" repeatCount="indefinite"/>
+  <g opacity=".7" fill="none" stroke="#67E8F9">
+    <path d="M760 84h42l18 18v-34h32" stroke-opacity=".38"/>
+    <path d="M769 328h44l19-19h25" stroke="#C084FC" stroke-opacity=".4"/>
+    <circle cx="820" cy="102" r="3" fill="#67E8F9" filter="url(#glow)"/>
+    <circle cx="832" cy="309" r="3" fill="#C084FC" filter="url(#glow)"/>
+  </g>
+
+  <g transform="translate(960 198)">
+    <circle r="126" fill="#8B5CF6" fill-opacity=".1" filter="url(#soft-glow)">
+      <animate attributeName="r" values="112;132;112" dur="5s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="980" cy="137" r="2.5" fill="#C084FC">
-      <animateTransform attributeName="transform" type="rotate" from="360 980 174" to="0 980 174" dur="8s" repeatCount="indefinite"/>
+    <circle r="142" fill="none" stroke="#8B5CF6" stroke-opacity=".24"/>
+    <circle r="126" fill="none" stroke="#67E8F9" stroke-opacity=".32" stroke-dasharray="2 10">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="42s" repeatCount="indefinite"/>
     </circle>
   </g>
-  <circle cx="980" cy="174" r="52" fill="#8B5CF6" fill-opacity=".1" filter="url(#soft-glow)">
-    <animate attributeName="r" values="48;58;48" dur="4s" repeatCount="indefinite"/>
-    <animate attributeName="fill-opacity" values=".08;.2;.08" dur="4s" repeatCount="indefinite"/>
-  </circle>
-  <g transform="translate(980 174)" fill="none" stroke="url(#neon)" stroke-width="2" opacity=".8">
-    <path d="M-25 -18L-48 0l23 18M25 -18L48 0 25 18M10 -30L-10 30"/>
-    <circle r="37" stroke-dasharray="1 7" stroke-linecap="round">
-      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="18s" repeatCount="indefinite"/>
-    </circle>
+
+  <!-- Original anime-inspired coding mascot -->
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <!-- hair behind the character -->
+    <path d="M841 174c-18-54 8-112 65-121 55-9 104 22 107 81l-3 72-29 61-120-9-24-54z" fill="#6D28D9" stroke="#C4B5FD" stroke-opacity=".5" stroke-width="2"/>
+    <path d="M855 162c-9 30-8 63 2 93l-28 25c-12-47-10-88 4-124zM983 157c13 28 16 62 8 103l27 20c13-50 9-91-7-125z" fill="url(#hair)" stroke="#C4B5FD" stroke-opacity=".55" stroke-width="2"/>
+    <!-- hoodie and shoulders -->
+    <path d="M830 310c8-47 34-71 76-78h58c43 7 70 33 78 78l9 54H817z" fill="url(#hoodie)" stroke="#A78BFA" stroke-width="2"/>
+    <path d="M893 243c9 20 24 31 43 31s35-11 45-31l17 11-27 53h-69l-27-53z" fill="#24183F" stroke="#8B5CF6" stroke-width="2"/>
+    <path d="M924 272l12 15 13-15-5 38h-15z" fill="#67E8F9" fill-opacity=".7"/>
+    <path d="M848 303l24-12M1008 303l-23-12" stroke="#C4B5FD" stroke-opacity=".45" stroke-width="3"/>
+    <!-- face -->
+    <path d="M864 144c0-40 26-67 70-67 44 0 69 29 69 68v30c0 41-29 73-69 73-41 0-70-32-70-73z" fill="#F2C6B8" stroke="#FBCFE8" stroke-width="2"/>
+    <path d="M860 151c-13-59 13-96 67-103 52-7 89 21 91 70-13-5-25-14-34-27-19 20-50 31-96 29-3 15-12 26-28 31z" fill="url(#hair)" stroke="#DDD6FE" stroke-width="2"/>
+    <path d="M866 127c13-15 17-28 15-43 13 12 20 27 19 43M905 118c22-13 33-27 38-47 8 19 9 37 2 54M953 124c16-7 28-18 37-34 7 17 9 31 5 45" fill="none" stroke="#F5F3FF" stroke-opacity=".62" stroke-width="5"/>
+    <!-- ears and headset -->
+    <path d="M862 155c-12-8-18 2-12 18 3 9 9 13 16 12M1001 155c12-8 18 2 12 18-3 9-9 13-16 12" fill="#E9AFA8" stroke="#FBCFE8" stroke-width="2"/>
+    <path d="M851 157c-5-49 22-81 67-87 45-6 77 19 81 63" fill="none" stroke="#67E8F9" stroke-width="6" filter="url(#glow)"/>
+    <rect x="844" y="146" width="14" height="34" rx="7" fill="#17122A" stroke="#67E8F9" stroke-width="2"/>
+    <rect x="996" y="146" width="14" height="34" rx="7" fill="#17122A" stroke="#67E8F9" stroke-width="2"/>
+    <!-- expressive eyes -->
+    <path d="M879 164q16-14 32 0M942 164q16-14 32 0" fill="none" stroke="#563B6E" stroke-width="4"/>
+    <ellipse cx="895" cy="178" rx="8" ry="13" fill="#27203C"/>
+    <ellipse cx="958" cy="178" rx="8" ry="13" fill="#27203C"/>
+    <ellipse cx="898" cy="175" rx="2.8" ry="4.3" fill="#67E8F9">
+      <animate attributeName="opacity" values="1;1;0;1" keyTimes="0;.93;.96;1" dur="5s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse cx="961" cy="175" rx="2.8" ry="4.3" fill="#67E8F9">
+      <animate attributeName="opacity" values="1;1;0;1" keyTimes="0;.93;.96;1" dur="5s" repeatCount="indefinite"/>
+    </ellipse>
+    <path d="M926 181l-4 14 8 1M914 207q12 9 25 0" fill="none" stroke="#B7657D" stroke-width="2.5"/>
+    <path d="M876 194q12 7 22 0M953 194q12 7 22 0" fill="none" stroke="#F093A8" stroke-opacity=".65" stroke-width="5"/>
+    <!-- hands typing -->
+    <path d="M859 306l-29 23 22 21 37-31M990 305l29 23-22 21-38-31" fill="#E9B7AD" stroke="#FBCFE8" stroke-width="2"/>
+    <!-- laptop -->
+    <path d="M862 303h196l18 77H844z" fill="url(#screen)" stroke="#67E8F9" stroke-width="2"/>
+    <path d="M878 315h164v48H878z" fill="#100B1D" stroke="#8B5CF6" stroke-opacity=".7"/>
+    <circle cx="890" cy="325" r="2" fill="#F87171"/>
+    <circle cx="898" cy="325" r="2" fill="#FBBF24"/>
+    <circle cx="906" cy="325" r="2" fill="#34D399"/>
+    <path d="M892 340l7 6-7 6M905 352h23" fill="none" stroke="#67E8F9" stroke-width="2"/>
+    <path d="M837 381h246l-16 9H850z" fill="#24183F" stroke="#A78BFA" stroke-width="2"/>
+    <path d="M945 383h31" stroke="#67E8F9" stroke-width="2"/>
   </g>
+
   <g fill="#67E8F9" filter="url(#glow)">
-    <circle cx="980" cy="65" r="3"><animate attributeName="opacity" values=".35;1;.35" dur="2.1s" repeatCount="indefinite"/></circle>
-    <circle cx="1088" cy="174" r="2.5"><animate attributeName="opacity" values="1;.3;1" dur="2.8s" repeatCount="indefinite"/></circle>
-    <circle cx="872" cy="174" r="2.5"><animate attributeName="opacity" values=".3;1;.3" dur="2.5s" repeatCount="indefinite"/></circle>
-    <circle cx="980" cy="283" r="3"><animate attributeName="opacity" values=".4;1;.4" dur="1.9s" repeatCount="indefinite"/></circle>
+    <circle cx="837" cy="129" r="3"><animate attributeName="opacity" values=".3;1;.3" dur="2.2s" repeatCount="indefinite"/></circle>
+    <circle cx="1079" cy="184" r="2.5"><animate attributeName="opacity" values="1;.3;1" dur="2.7s" repeatCount="indefinite"/></circle>
+    <circle cx="1080" cy="282" r="3"><animate attributeName="opacity" values=".4;1;.4" dur="1.9s" repeatCount="indefinite"/></circle>
   </g>
+  <text x="1092" y="119" font-family="monospace" font-size="12" fill="#C4B5FD" opacity=".8">&lt;code/&gt;</text>
+  <text x="801" y="231" font-family="monospace" font-size="15" fill="#67E8F9" opacity=".8">{ }</text>
 
-  <path d="M790 75h55l18 18v-34h68" fill="none" stroke="#67E8F9" stroke-opacity=".5" stroke-width="1.5"/>
-  <path d="M800 274h53l20-20h65" fill="none" stroke="#A78BFA" stroke-opacity=".5" stroke-width="1.5"/>
-  <circle cx="863" cy="93" r="3" fill="#67E8F9" filter="url(#glow)">
-    <animate attributeName="r" values="2;4;2" dur="2s" repeatCount="indefinite"/>
-  </circle>
-  <circle cx="873" cy="254" r="3" fill="#C084FC" filter="url(#glow)">
-    <animate attributeName="r" values="3;2;3" dur="1.7s" repeatCount="indefinite"/>
-  </circle>
-
-  <rect x="1.5" y="1.5" width="1197" height="357" rx="21" fill="none" stroke="url(#neon)" stroke-width="2" opacity=".85"/>
-  <rect x="-240" y="0" width="180" height="360" fill="url(#beam)" opacity=".15" transform="skewX(-18)">
-    <animate attributeName="x" values="-260;1420" dur="8s" repeatCount="indefinite"/>
+  <rect x="1.5" y="1.5" width="1197" height="417" rx="23" fill="none" stroke="url(#neon)" stroke-width="2" opacity=".82"/>
+  <rect x="-240" y="0" width="180" height="420" fill="url(#neon)" opacity=".07" transform="skewX(-18)">
+    <animate attributeName="x" values="-260;1420" dur="10s" repeatCount="indefinite"/>
   </rect>
-  <path d="M52 302H1148" stroke="#A78BFA" stroke-opacity=".18"/>
-  <rect x="52" y="301" width="120" height="2" rx="1" fill="url(#neon)" filter="url(#glow)">
-    <animate attributeName="x" values="52;1028;52" dur="12s" repeatCount="indefinite"/>
+  <path d="M52 342H1148" stroke="#A78BFA" stroke-opacity=".18"/>
+  <rect x="52" y="341" width="120" height="2" rx="1" fill="url(#neon)" filter="url(#glow)">
+    <animate attributeName="x" values="52;1028;52" dur="13s" repeatCount="indefinite"/>
   </rect>
 
-  <text x="70" y="66" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" letter-spacing="4" fill="#67E8F9">&lt;/&gt;  SOFTWARE ENGINEERING  ·  BACKEND  ·  CLOUD</text>
-  <text x="70" y="150" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="56" font-weight="700" fill="#C084FC" opacity=".6" filter="url(#soft-glow)">Siyamthanda Ndzipha</text>
-  <text x="70" y="150" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="56" font-weight="700" fill="#F5F0FF">Siyamthanda Ndzipha</text>
-  <text x="72" y="197" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" fill="#D9B5FF">Final Year Software Engineering Student at WeThinkCode_</text>
-  <text x="72" y="239" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" letter-spacing="2" fill="#A78BFA">BUILDING SYSTEMS THAT MAKE A DIFFERENCE</text>
+  <text x="70" y="72" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" letter-spacing="4" fill="#67E8F9">&lt;/&gt;  SOFTWARE ENGINEERING  ·  BACKEND  ·  CLOUD</text>
+  <text x="70" y="157" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="52" font-weight="700" fill="#C084FC" opacity=".6" filter="url(#soft-glow)">Siyamthanda</text>
+  <text x="70" y="157" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="52" font-weight="700" fill="#F5F0FF">Siyamthanda</text>
+  <text x="70" y="216" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="52" font-weight="700" fill="#C084FC" opacity=".6" filter="url(#soft-glow)">Ndzipha</text>
+  <text x="70" y="216" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="52" font-weight="700" fill="#F5F0FF">Ndzipha</text>
+  <text x="72" y="255" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#D9B5FF">Final-year student at WeThinkCode_</text>
+  <text x="72" y="284" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" letter-spacing="1.5" fill="#A78BFA">BUILDING SYSTEMS THAT MAKE A DIFFERENCE</text>
 
-  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="1">
-    <rect x="72" y="262" width="112" height="27" rx="13.5" fill="#8B5CF6" fill-opacity=".15" stroke="#A78BFA" stroke-opacity=".55"/>
-    <circle cx="88" cy="275.5" r="3" fill="#67E8F9" filter="url(#glow)">
-      <animate attributeName="opacity" values=".4;1;.4" dur="1.8s" repeatCount="indefinite"/>
-    </circle>
-    <text x="99" y="280" fill="#E9D5FF">BACKEND</text>
-    <rect x="194" y="262" width="104" height="27" rx="13.5" fill="#06B6D4" fill-opacity=".1" stroke="#67E8F9" stroke-opacity=".45"/>
-    <circle cx="210" cy="275.5" r="3" fill="#67E8F9" filter="url(#glow)">
-      <animate attributeName="opacity" values="1;.35;1" dur="2.4s" repeatCount="indefinite"/>
-    </circle>
-    <text x="221" y="280" fill="#CFFAFE">AWS CLOUD</text>
-    <rect x="308" y="262" width="100" height="27" rx="13.5" fill="#8B5CF6" fill-opacity=".15" stroke="#A78BFA" stroke-opacity=".55"/>
-    <circle cx="324" cy="275.5" r="3" fill="#C084FC" filter="url(#glow)">
-      <animate attributeName="opacity" values=".45;1;.45" dur="2.1s" repeatCount="indefinite"/>
-    </circle>
-    <text x="335" y="280" fill="#E9D5FF">JAVA · API</text>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="1">
+    <rect x="72" y="303" width="105" height="25" rx="12.5" fill="#8B5CF6" fill-opacity=".15" stroke="#A78BFA" stroke-opacity=".55"/>
+    <circle cx="86" cy="315.5" r="3" fill="#67E8F9"/>
+    <text x="97" y="320" fill="#E9D5FF">BACKEND</text>
+    <rect x="187" y="303" width="100" height="25" rx="12.5" fill="#06B6D4" fill-opacity=".1" stroke="#67E8F9" stroke-opacity=".45"/>
+    <circle cx="201" cy="315.5" r="3" fill="#67E8F9"/>
+    <text x="212" y="320" fill="#CFFAFE">AWS CLOUD</text>
+    <rect x="297" y="303" width="99" height="25" rx="12.5" fill="#8B5CF6" fill-opacity=".15" stroke="#A78BFA" stroke-opacity=".55"/>
+    <circle cx="311" cy="315.5" r="3" fill="#C084FC"/>
+    <text x="322" y="320" fill="#E9D5FF">JAVA · API</text>
   </g>
 </svg>
