@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/animations/banner.svg" alt="Siyamthanda Ndzipha, a software engineer with an anime coding character" width="100%">
+  <img src="https://github.com/user-attachments/assets/2263ade0-7f76-482e-a190-0202e4c79118" alt="Code, Coffee, Repeat - A Night Shift" width="100%">
 </div>
 
 <br>
